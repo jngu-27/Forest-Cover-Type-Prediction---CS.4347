@@ -1,1 +1,30 @@
-# Forest-Cover-Type-Prediction---CS.4347
+# Forest-Cover-Type-Prediction by Justin Nguyen
+This github repository holds the jupyter notebooks for data preparation, training, hyperparameter tuning, and evaluation for Logistic Regression, Random Forest, and Stacking Classifier. The dataset is supplied by Kaggle's Forest Cover Type Dataset.
+
+## Dataset  
+Supplied by Kaggle's Forest Cover Type Dataset: https://www.kaggle.com/competitions/forest-cover-type-prediction/data.  
+1. On Kaggle's website, scroll down and click on Download All and click "download as ZIP file".
+2. Extract the ZIP file  
+
+## Jupyter Lab Setup
+Run the Jupyter notebooks either through Google Collab or through Anaconda, locally, etc.   
+
+### Python Dependencies (DISREGARD if using something like Google Collab)
+
+1. Make sure you're in a virtual environment (.venv).
+2. Run python -m pip install -r requirements.txt in CMD
+
+## Folders
+
+Jupyter notebooks used to train models, create visualization graphs, and handle data is found inside of the Jupyter Notebooks file. Inside this file contains:
+1. Data folder containing jupyter notebooks to interpret the dataset.
+2. Tuning folder containing jupyter notebooks that show how tuning was done on all three models.
+3. Tuned Models folder containing the three distinct machine learning models that include performance metrics.  
+
+Results and documentation can be found inside of the Documentation folder.  
+
+## Summary:
+
+All hyperparametric tuning was done using either GridSearchCV or RandomizedSearchCV according to validation accuracy. Stacking Classifier achieved the highest test accuracy (85.85%) followed closely by Random Forest (85.42%). Logistic Regression had the lowest performance on this dataset compared to the other two models (69.54%).
+
+
