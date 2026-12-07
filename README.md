@@ -17,11 +17,10 @@ Run the Jupyter notebooks either through Google Collab or through Anaconda, loca
 ## Folders
 
 Jupyter notebooks used to train models, create visualization graphs, and handle data is found inside of the Jupyter Notebooks file. Inside this file contains:
-1. Data folder containing jupyter notebooks to interpret the dataset.
-2. Tuning folder containing jupyter notebooks that show how tuning was done on all three models.
-3. Tuned Models folder containing the three distinct machine learning models that include performance metrics.  
+1. DatasetChecks.ipynb : Notebook to check the database for missing values and list observations, categories, summaries, etc. for preprocessing and model tuning.
+2. MachineLearningModelsEvaluation.ipynb : Notebook that shows how each mode was tuned, how preprocessing was set, the results and evaluation graphs, and conclusions/discussions.
 
-Results and documentation can be found inside of the Documentation folder.  
+Certain documentation can be found in the documentation folder.  
 
 ## Summary:
 
