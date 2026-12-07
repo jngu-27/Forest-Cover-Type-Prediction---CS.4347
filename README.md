@@ -16,9 +16,9 @@ Run the Jupyter notebooks either through Google Collab or through Anaconda, loca
 
 ## Folders
 
-Jupyter notebooks used to train models, create visualization graphs, and handle data is found inside of the Jupyter Notebooks file. Inside this file contains:
-1. DatasetChecks.ipynb : Notebook to check the database for missing values and list observations, categories, summaries, etc. for preprocessing and model tuning.
-2. MachineLearningModelsEvaluation.ipynb : Notebook that shows how each mode was tuned, how preprocessing was set, the results and evaluation graphs, and conclusions/discussions.
+Jupyter notebooks used to train models, create visualization graphs, and handle data is found inside of the Jupyter Notebooks file. train.csv is required from Kaggle's dataset and must be uploaded onto the notebooks to run the code. Inside this file contains:
+1. DatasetChecks.ipynb : Notebook to check the database for missing values and list observations, categories, summaries, etc. for preprocessing and model tuning. When ran, it qill prompt you to upload train.csv.
+2. MachineLearningModelsEvaluation.ipynb : Notebook that shows how each mode was tuned, how preprocessing was set, the results and evaluation graphs, and conclusions/discussions.  When ran, it will prompt you to upload train.csv.
 
 Certain documentation can be found in the documentation folder.  
 
